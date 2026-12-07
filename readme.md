@@ -18,6 +18,26 @@ Evaluator & Summarizer — macOS (Apple Silicon,minimum 16 GB)
 Οπότε εδώ είναι το αποτέλεσμα: ένα self-contained YouTube Time Saver για Mac
 
 
+Εγκατάσταση:
+
+Ανοίξε το dmg, αντιγράφτε το YTS στo /Applicaitons
+
+##ΠΡΟΣΟΧΗ ΠΡΟΣΟΧΗ!
+
+
+
+
+
+Welcome — first run
+
+Everything runs locally on this Mac — nothing is uploaded. On your first run the app may need to download what it's missing: the AI model (a few GB) and, if a helper tool isn't already installed, that tool too. These downloads happen once, in the background, and can take a few minutes depending on your connection — progress is shown on the page.
+
+Files are stored in your user folder and reused on every later run.
+Whisper (transcription) and the LLM run one at a time to fit in memory.
+You can change or shrink the model later in settings.
+If a download fails, check your internet connection and try again — nothing was lost.
+
+
 
 ## Βασικές δυνατότητες
 
